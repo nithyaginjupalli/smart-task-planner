@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nithya's Smart Task Planner</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="bg1"></div>
+<div class="bg2"></div>
+
+<!-- LOGIN PAGE -->
+<div id="loginPage" class="page">
+    <div class="card glow">
+
+        <h1>🚀Nithya's Smart Task Planner</h1>
+        <p class="subtitle">Transform Goals Into Reality</p>
+
+        <input type="text" id="username" placeholder="Enter Your Name">
+        <input type="text" id="userGoal" placeholder="Enter Your Goal">
+
+        <button id="startBtn">Start Journey</button>
+
+    </div>
+</div>
+
+<!-- DASHBOARD -->
+<div id="dashboardPage" class="page">
+    <div class="card glow">
+
+        <h2 id="welcomeText"></h2>
+
+        <div class="goal-box">
+            <h3>Your Goal</h3>
+            <p id="goalText"></p>
+            <p class="goal-message">
+                Success is not achieved in a single step, but through daily progress. This planner is designed to guide you clear direction, helping you stay consistent, focused, and motivated throughout your Journey.
+            </p>
+            
+        </div>
+
+        <button id="openRoadmap">View Roadmap</button>
+
+    </div>
+</div>
+
+<!-- ROADMAP -->
+<div id="roadmapPage" class="page">
+    <div class="card glow">
+
+        <button id="backBtn">← Go Back</button>
+
+        <h2 id="roadmapTitle"></h2>
+
+        <ul id="roadmapList"></ul>
+
+        <button id="completeBtn">Complete Journey ✨</button>
+
+    </div>
+</div>
+
+<!-- THANK YOU -->
+<div id="thankYouPage" class="page">
+    <div class="card glow">
+
+        <h1>🎉 Congratulations!</h1>
+
+        <p>Thank you for using Smart Task Planner</p>
+        <p>Keep learning and keep growing 🚀</p>
+
+        <button id="restartBtn">Start Again</button>
+
+    </div>
+</div>
+
+<footer>
+    Designed & Developed by Nithya ✨
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

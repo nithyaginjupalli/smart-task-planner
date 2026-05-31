@@ -1,0 +1,184 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* =========================
+   BODY BACKGROUND (PINK + BLUE + PURPLE)
+========================= */
+body{
+    min-height:100vh;
+    overflow-x:hidden;
+    background: linear-gradient(135deg,
+        #ffafcc,   /* baby pink */
+        #a2d2ff,   /* baby blue */
+        #cdb4db    /* soft purple */
+    );
+    position:relative;
+}
+
+/* FLOATING GLOW CIRCLES */
+.bg1,.bg2{
+    position:absolute;
+    border-radius:50%;
+    filter:blur(130px);
+    z-index:-1;
+    animation: floatGlow 6s ease-in-out infinite alternate;
+}
+
+.bg1{
+    width:320px;
+    height:320px;
+    background: radial-gradient(circle,#ff69b4,#ffc8dd,transparent);
+    top:-100px;
+    left:-100px;
+}
+
+.bg2{
+    width:380px;
+    height:380px;
+    background: radial-gradient(circle,#4cc9f0,#bde0fe,transparent);
+    bottom:-120px;
+    right:-120px;
+}
+
+@keyframes floatGlow{
+    from{
+        transform:translateY(0) scale(1);
+        opacity:0.7;
+    }
+    to{
+        transform:translateY(40px) scale(1.1);
+        opacity:1;
+    }
+}
+
+/* LIGHT OVERLAY */
+body::before{
+    content:"";
+    position:absolute;
+    width:100%;
+    height:100%;
+    background: radial-gradient(circle at center,rgba(255,255,255,0.15),transparent 60%);
+    z-index:-2;
+}
+
+/* =========================
+   PAGE
+========================= */
+.page{
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* GLASS CARD */
+.card{
+    width:90%;
+    max-width:600px;
+    background:rgba(255,255,255,0.25);
+    backdrop-filter:blur(25px);
+    border-radius:25px;
+    padding:30px;
+    text-align:center;
+    color:#333;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* GLOW CARD ANIMATION */
+.glow{
+    animation: glow 2.5s infinite alternate;
+}
+
+@keyframes glow{
+    from{
+        box-shadow:0 0 15px #ffafcc,0 0 25px #a2d2ff;
+    }
+    to{
+        box-shadow:0 0 35px #cdb4db,0 0 60px #4cc9f0;
+    }
+}
+
+/* HEADINGS */
+h1,h2,h3{
+    color:#5a189a;
+}
+
+/* SUBTITLE */
+.subtitle{
+    color:#555;
+    margin-bottom:20px;
+}
+
+/* INPUT */
+input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:none;
+    border-radius:10px;
+    outline:none;
+    background:#ffffff;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* BUTTON */
+button{
+    margin-top:10px;
+    padding:12px 20px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    font-weight:bold;
+    background:linear-gradient(45deg,#ff69b4,#4cc9f0);
+    color:white;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 20px #a2d2ff;
+}
+
+/* GOAL BOX */
+.goal-box{
+    margin:20px 0;
+    padding:15px;
+    background:rgba(255,255,255,0.4);
+    border-left:5px solid #ff69b4;
+    border-radius:10px;
+}
+
+/* ROADMAP */
+#roadmapList{
+    text-align:left;
+    margin-top:15px;
+}
+
+#roadmapList li{
+    margin:8px 0;
+    padding:10px;
+    background:rgba(255,255,255,0.4);
+    border-left:4px solid #4cc9f0;
+    border-radius:8px;
+}
+
+footer{
+    position:fixed;
+    bottom:10px;
+    left:50%;
+    transform:translateX(-50%);
+    text-align:center;
+    color:#5a189a;
+    font-weight:600;
+    font-size:14px;
+    background:rgba(255, 255, 255, 0.852);
+    padding:6px 12px;
+    border-radius:10px;
+    backdrop-filter:blur(10px);
+}
